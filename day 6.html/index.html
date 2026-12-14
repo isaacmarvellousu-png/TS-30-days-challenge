@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student Details</legend>
+        <label for="fullname">Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+        <input type="submit" value="Submit">
+        <br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <br>
+        </fieldset>
+        <fieldset>
+            <legend>Additional Information</legend>
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+            <br>
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            <option value="other">Other</option>
+        </select>
+        <br>
+        <label for="course" name="course">Course:</label>
+        <select id="course" name="course">
+            <option value="btech">Frontend Development</option>
+            <option value="mtech">Backend Development</option>
+            <option value="mba">Full Stack Development</option>
+        </select> 
+        <br>
+        <label for="address">Address:</label>
+        <input id="address" name="address" rows="4" cols="50">
+        <br>
+        <label for="accept" name="accept"></label>
+        <input type="checkbox" id="accept" name="accept">
+        I have read and accept the terms and conditions.
+        <br>
+        <button type="submit" value="Submit">Submit</button>
+        <br> 
+        <button type="reset" value="Reset">Clear Form</button>
+        </fieldset>
+    </form>
+</body>
+</html>
