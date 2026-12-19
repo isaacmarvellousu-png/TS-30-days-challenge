@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+}
+
+.card {
+  width: 320px;
+  margin: 40px auto;
+  padding: 24px;
+  border: 1px solid #c5d0e3;
+  border-radius: 12px;
+  background-color: white;
+  text-align: center;
+}
+
+.card img {
+  display: block;
+  max-width: 100%;
+  border-radius: 50%;
+}
+
+.card h2 {
+  margin: 16px 0 8px;
+  font-size: 28px;
+}
+.card p {
+  margin: 0;
+  font-size: 18px;
+  color: #666;
+}
+.card-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.card-link1 {
+  display: inline;
+  margin-top: 16px;
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.card-link2 {
+  display: block;
+  margin-top: 16px;
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.card-button {
+  display: none;
+  margin-top: 16px;
+  padding: 12px 24px;
+  background-color: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
