@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 5px 15px;
+        border-bottom: 3px solid orangered;
+        color: white;
+        background-color: #0b2a6b;
+        position: fixed;
+        top: 0;
+        right: 0;
+        left: 0;
+        z-index: 100;
+    }
+    .brand{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+    ul{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        list-style: none;
+        gap: 30px;
+    }
+    a{
+        color: white;
+        text-decoration: none;
+    }
+    .services{
+        margin-top: 100px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .card{
+        margin-top: 10px;
+        background-color: red;
+        color: white;
+        flex: 1 1 250px;
+        text-align: center;
+        padding: 10px 15px;
+    }
+</style>
+<body>
+    <header>
+        <span class="brand">
+            <img src="images/logo.png" alt="" width="50px" height="50px">
+            <h1>CODEV</h1>
+        </span>
+        <span class="nav">
+            <nav>
+                <ul>
+                    <li>
+                        <a href="#">Home</a>
+                    </li>
+                    <li>
+                        <a href="#">About</a>
+                    </li>
+                    <li>
+                        <a href="#">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </span>
+    </header><br>
+
+    <div class="services">
+    <div class="card">
+        <h2>
+           HTML
+        </h2>
+    </div>
+
+     <div class="card" style="background-color: blue;">
+        <h2 >
+            CSS
+        </h2>
+    </div>
+
+    <div class="card" style="background-color: yellow;">
+        <h2>
+            JAVASCRIPT
+        </h2>
+    </div>
+    </div>
+</body>
+</html>
