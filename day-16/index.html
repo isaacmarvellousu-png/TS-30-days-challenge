@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+h1{
+    text-align: center;
+}
+.gallery{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.gallery .featured {
+  grid-column: span 2;
+}
+</style>
+<body>
+    <h1>Photo Gallery</h1>
+    <div class="gallery">
+        <img src="images/image 1.png" alt="1st image" class="featured">
+        <img src="images/tech.png" alt="">
+        <img src="images/library girl.jpg" alt="">
+        <img src="images/graduation.jpg" alt="">
+        <img src="images/FF3.jpg" alt="">
+    </div>
+</body>
+</html>
