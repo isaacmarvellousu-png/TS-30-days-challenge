@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive design</title>
+</head>
+<style>
+    body{
+        background-color: gainsboro;
+    }
+    .container{
+        padding: 15px 25px;
+        text-align: center;
+    }
+   .navbar ul {
+  flex-direction: column;
+}
+
+.gallery {
+  grid-template-columns: 1fr;
+}
+
+/* tablet and up */
+@media (min-width: 768px) {
+  .navbar ul {
+    flex-direction: row;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* desktop */
+@media (min-width: 1024px) {
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+</style>
+<body>
+    <div class="nal-ul">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+    <div class="container">
+    <h1>Photo Gallery</h1>
+    <div class="gallery">
+        <img src="images/FF3.jpg" alt="" class="first" width="325px" height="250px">
+        <img src="images/graduation.jpg" alt="" width="325px" height="250px">
+        <img src="images/image 1.png" alt="" width="325px" height="250px">
+        <img src="images/library girl.jpg" alt="" width="325px" height="250px">
+        <img src="images/tech.png" alt="" width="325px" height="250px" style="grid-column: span 2;">
+    </div>
+    </div>
+</body>
+</html>
