@@ -1,0 +1,193 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #0202bb;
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+    background: white;
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand h1{
+    color: #0202bb;
+    font-size: 24px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #0202bb;
+    font-weight: bold;
+}
+
+.hero{
+    background-image: url('images/graduation.jfif');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 300px;
+    margin-top: 72px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.hero h2{
+    color: white;
+    font-size: 40px;
+    background: rgba(2, 2, 187, 0.7);
+    padding: 15px 25px;
+    border-radius: 8px;
+}
+
+.about-us{
+    text-align: center;
+}
+.about-us h2{
+    color: #0202bb;
+}
+.about-us p{
+    line-height: 1.7;
+}
+
+.btn{
+    background: white;
+    color: #0202bb;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+}
+
+.card h2{
+    color: #0202bb;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+.card{
+    padding: 20px;
+}
+
+.card-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1100px;
+    margin: auto;
+    gap: 25px;
+}
+
+.card-grid img{
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.contact{
+    margin: 12px auto;
+}
+.contact h2{
+    color: #0202bb;
+    text-align: center;
+    margin-bottom: 10px;
+}
+form{
+    border: 1px solid blue;
+    width: 420px;
+    margin: auto;
+    padding: 12px 15px;
+}
+form label{
+    font-weight: bold;
+    color: #0202bb;
+}
+form input{
+    width: 100%;
+    padding: 5px;
+    font-size: 16px;
+}
+form button{
+    width: 100%;
+    margin-top: 10px;
+    background-color: #0202bb;
+    color: white;
+    padding: 9px;
+    font-weight: bold;
+    border: none;
+}
+form select{
+    width: 100%;
+    padding: 5px;
+    font-size: 16px;
+}
+#msg{
+    width: 100%;
+    height: 100px;
+}
+footer{
+    text-align: center;
+    background-color: #0202bb;
+    color: white;
+    font-weight: bold;
+    padding: 20px;
+}
+
+@media (max-width: 375px){
+    .card-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: auto;
+    gap: 10px;
+}
+}
+
+@media (max-width: 768px){
+    .card-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: auto;
+    gap: 10px;
+}
+}
+
+@media (max-width: 1200px){
+    .card-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: auto;
+    gap: 10px;
+}
+}
+
