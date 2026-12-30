@@ -7,7 +7,15 @@
 button{
     background-color: teal;
     color: white;
-    padding: 7px 15px;
-    font-weight: bolder;
+    font-weight: bold;
+    padding: 8px 16px;
     display: block;
+    margin: 7px;
+    border: none;
+    border-radius: 8px;
+}
+p{
+    font-size: 17px;
+    line-height: 2px;
+    letter-spacing: 1px;
 }
