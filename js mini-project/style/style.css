@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0202bb;
+    text-align: center;
+}
+h1{
+    color: white;
+    margin: 20px 0;
+}
+button{
+    width: 100%;
+    padding: 15px 25px;
+    margin: 5px 0;
+    border: 1px solid #0202bb;
+    background-color: aliceblue;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+}
+.container{
+    width: 400px;
+    border: 2px solid orangered;
+    max-width: 100%;
+    padding: 20px;
+    background-color: white;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px grey;
+}
+#scores{
+    color: #333;
+    font-weight: bold;
+    margin: 10px 0;
+    text-align: left;
+    
+}
+#message{
+    color: #333;
+    font-weight: bold;
+    margin: 10px 0;
+    text-align: right;
+}
+#question{
+    color: #333;
+    margin: 10px 0;
+    font-size: 17px;
+    text-align: left;
+    line-height: 1.5;
+}
